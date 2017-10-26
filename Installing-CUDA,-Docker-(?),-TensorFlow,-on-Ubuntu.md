@@ -26,7 +26,7 @@
 4. Поставить nvidia-docker: https://github.com/NVIDIA/nvidia-docker 
 5. https://github.com/illusionww/docker-jupyter-nn-tools – сделать отсюда
     1. Build from Scratch
-    2. Run (только замените -p 8888:8888 на -p 80:8888)
+    2. Run (только замените `-p 8888:8888` на `-p 80:8888`)
 
     Запустится контейнер, в котором будет уже установлено все вот это: https://github.com/illusionww/docker-jupyter-nn-tools/blob/master/Dockerfile
 
