@@ -2,9 +2,9 @@
 > Docker - Build, Ship, and Run Any App, Anywhere.
 
 Идейно, докер создает виртуальную машину как VMware или VirtualBox, но в докер-контейнерах программы работают без потери производительности (в случае, когда хостовая ОС основана на ядре линукса) (и на windows 10 тоже нативно работает, но криво).
+Мануал основан вот на этом: https://www.tensorflow.org/install/install_linux
 
 # Вариант 1. Installing with native pip
-Вот тут все написано правильно: https://www.tensorflow.org/install/install_linux, распишу примерно по шагам: 
 1. `sudo add-apt-repository ppa:graphics-drivers/ppa` \
    `sudo apt-get update` \
    `sudo apt-get install nvidia-375 nvidia-cuda-toolkit nvidia-modprobe python3 python3-pip python3-dev`
