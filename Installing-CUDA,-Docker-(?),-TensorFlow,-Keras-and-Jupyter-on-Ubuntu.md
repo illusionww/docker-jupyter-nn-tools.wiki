@@ -13,7 +13,8 @@
 3. Поставить CuDNN: https://developer.nvidia.com/cudnn – нужно зарегистрироваться, скачать отсюда https://developer.nvidia.com/rdp/cudnn-download из вкладки Download cuDNN v6.0 (April 27, 2017), for CUDA 8.0 два пакета:
     1. cuDNN v6.0 Runtime Library for Ubuntu 16.04 (Deb)
     2. cuDNN v6.0 Developer Library for Ubuntu 16.04 (Deb)
-и установить их через `sudo dpkg -i` (именно в таком порядке)
+
+    и установить их через `sudo dpkg -i` (именно в таком порядке)
 4. `sudo pip3 install numpy Pillow tensorflow-gpu keras h5py jupyter`
 5. Запустить командой `jupyter notebook --ip=0.0.0.0 --port=80 --no-browser`
 По идее готово за исключением того, что будет не хватать кучи библиотек
