@@ -44,4 +44,4 @@
     `from tensorflow.python.client import device_lib` \
     `print(device_lib.list_local_devices())`
 
-    – если где-то в выводе есть `device_type: "GPU"` – значит все хорошо
+    Если где-то в выводе есть `device_type: "GPU"` – значит все хорошо
