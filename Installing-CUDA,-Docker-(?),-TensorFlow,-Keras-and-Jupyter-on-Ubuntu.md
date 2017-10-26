@@ -15,7 +15,7 @@
     2. cuDNN v6.0 Developer Library for Ubuntu 16.04 (Deb)
 
     и установить их через `sudo dpkg -i` (именно в таком порядке)
-4. `sudo pip3 install numpy Pillow tensorflow-gpu keras h5py jupyter`
+4. `sudo pip3 install numpy matplotlib Pillow tensorflow-gpu keras h5py jupyter`
 5. Запустить командой `jupyter notebook --ip=0.0.0.0 --port=80 --no-browser`
 
 По идее готово за исключением того, что будет не хватать кучи библиотек
