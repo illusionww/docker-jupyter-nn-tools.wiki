@@ -2,6 +2,7 @@
 > Docker - Build, Ship, and Run Any App, Anywhere.
 
 Идейно, докер создает виртуальную машину как VMware или VirtualBox, но в докер-контейнерах программы работают без потери производительности (в случае, когда хостовая ОС основана на ядре линукса) (и на windows 10 тоже нативно работает, но криво).
+
 Мануал основан вот на этом: https://www.tensorflow.org/install/install_linux
 
 # Вариант 1. Installing with native pip
