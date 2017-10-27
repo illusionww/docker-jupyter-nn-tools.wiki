@@ -28,12 +28,11 @@
 1. ```
     sudo add-apt-repository ppa:graphics-drivers/ppa
     sudo apt-get update
-    sudo apt-get install nvidia-375 nvidia-cuda-toolkit nvidia-modprobe git
+    sudo apt-get install nvidia-375 nvidia-modprobe git
     ```
-2. Проверить, что заработала cuda: запустить `nvidia-smi`
-3. Поставить docker https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#install-using-the-repository (вариант amd64)
-4. Поставить nvidia-docker: https://github.com/NVIDIA/nvidia-docker 
-5. https://github.com/illusionww/docker-jupyter-nn-tools – сделать отсюда
+2. Поставить docker https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#install-using-the-repository (вариант amd64)
+3. Поставить nvidia-docker: https://github.com/NVIDIA/nvidia-docker 
+4. https://github.com/illusionww/docker-jupyter-nn-tools – сделать отсюда
     1. Build from Scratch
     2. Run (только замените `-p 8888:8888` на `-p 80:8888`)
 
