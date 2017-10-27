@@ -16,7 +16,7 @@
     1. cuDNN v6.0 Runtime Library for Ubuntu 16.04 (Deb)
     2. cuDNN v6.0 Developer Library for Ubuntu 16.04 (Deb)
 
-    и установить их через `sudo dpkg -i` (именно в таком порядке)
+    и установить их именно в таком порядке
 5. `sudo pip3 install numpy matplotlib Pillow tensorflow-gpu keras h5py jupyter tqdm`
 6. Запустить командой `sudo -b jupyter notebook --ip=0.0.0.0 --port=80 --no-browser`.
 
