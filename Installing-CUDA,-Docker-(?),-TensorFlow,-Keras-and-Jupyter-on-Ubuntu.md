@@ -9,15 +9,16 @@
 # Вариант 1. Installing with native pip
 1. `sudo add-apt-repository ppa:graphics-drivers/ppa` \
    `sudo apt-get update` \
-   `sudo apt-get install nvidia-375 nvidia-cuda-toolkit git python3 python3-pip python3-dev`
-2. Проверить, что заработала cuda: запустить `nvidia-smi`
-3. Поставить CuDNN: https://developer.nvidia.com/cudnn – нужно зарегистрироваться, скачать отсюда https://developer.nvidia.com/rdp/cudnn-download из вкладки Download cuDNN v6.0 (April 27, 2017), for CUDA 8.0 два пакета:
+   `sudo apt-get install nvidia-375 git python3 python3-pip python3-dev`
+2. Скачать cuda 8.0 https://developer.nvidia.com/cuda-80-ga2-download-archive (лучше как local deb) и установить ее через sudo dpkg -i
+3. Проверить, что cuda правильной версии `nvcc --version`
+4. Поставить CuDNN: https://developer.nvidia.com/cudnn – нужно зарегистрироваться, скачать отсюда https://developer.nvidia.com/rdp/cudnn-download из вкладки Download cuDNN v6.0 (April 27, 2017), for CUDA 8.0 два пакета:
     1. cuDNN v6.0 Runtime Library for Ubuntu 16.04 (Deb)
     2. cuDNN v6.0 Developer Library for Ubuntu 16.04 (Deb)
 
     и установить их через `sudo dpkg -i` (именно в таком порядке)
-4. `sudo pip3 install numpy matplotlib Pillow tensorflow-gpu keras h5py jupyter tqdm`
-5. Запустить командой `sudo -b jupyter notebook --ip=0.0.0.0 --port=80 --no-browser`.
+5. `sudo pip3 install numpy matplotlib Pillow tensorflow-gpu keras h5py jupyter tqdm`
+6. Запустить командой `sudo -b jupyter notebook --ip=0.0.0.0 --port=80 --no-browser`.
 
 Все заработает, но будет не хватать кучи библиотек
 
