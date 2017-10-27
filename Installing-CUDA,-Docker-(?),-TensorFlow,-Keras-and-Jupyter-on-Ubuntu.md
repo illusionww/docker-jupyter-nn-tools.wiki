@@ -9,7 +9,7 @@
 # Вариант 1. Installing with native pip
 1. `sudo add-apt-repository ppa:graphics-drivers/ppa` \
    `sudo apt-get update` \
-   `sudo apt-get install nvidia-375 nvidia-cuda-toolkit git`
+   `sudo apt-get install nvidia-375 nvidia-cuda-toolkit git python3 python3-pip python3-dev`
 2. Проверить, что заработала cuda: запустить `nvidia-smi`
 3. Поставить CuDNN: https://developer.nvidia.com/cudnn – нужно зарегистрироваться, скачать отсюда https://developer.nvidia.com/rdp/cudnn-download из вкладки Download cuDNN v6.0 (April 27, 2017), for CUDA 8.0 два пакета:
     1. cuDNN v6.0 Runtime Library for Ubuntu 16.04 (Deb)
