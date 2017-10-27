@@ -17,7 +17,7 @@
 
     и установить их через `sudo dpkg -i` (именно в таком порядке)
 4. `sudo pip3 install numpy matplotlib Pillow tensorflow-gpu keras h5py jupyter tqdm`
-5. Запустить командой `nohup jupyter notebook --ip=0.0.0.0 --port=80 --no-browser &`. Токен можно посмотреть, набрав `less output.log`
+5. Запустить командой `sudo -b jupyter notebook --ip=0.0.0.0 --port=80 --no-browser`. Токен можно посмотреть, набрав `less output.log`
 
 Все заработает, но будет не хватать кучи библиотек
 
